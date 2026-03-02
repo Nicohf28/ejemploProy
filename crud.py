@@ -4,6 +4,8 @@ from sqlalchemy.orm import Session
 from models import Task
 from schemas import TaskCreate
 
+print("Cambio 1.")
+
 def create_task(db: Session, task: TaskCreate):
     db_task = Task(
         title=task.title,

@@ -2,6 +2,8 @@
 
 from pydantic import BaseModel
 
+print("Cambio 3")
+
 class TaskBase(BaseModel):
     title: str
     description: str
